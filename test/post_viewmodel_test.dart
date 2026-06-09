@@ -1,7 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:posts_app/domain/entities/post.dart';
 import 'package:posts_app/domain/repositories/post_repository.dart';
-import 'package:posts_app/presentation/viewmodels/post_state.dart';
 import 'package:posts_app/presentation/viewmodels/post_viewmodel.dart';
 
 class FakePostRepository implements PostRepository {
